@@ -1,0 +1,31 @@
+body {
+    background: yellow;   
+}
+h1 {
+    background: green;
+    text-align: center;
+}
+.box {
+    width: 700px;
+    height: 700px;
+    border: 10px solid red;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    background-position: center;
+    justify-content: space-between;
+    background: blueviolet;
+    border-radius: 10px;
+}
+.item {
+    width: 200px;
+    background-image: url(https://avatars.mds.yandex.net/get-shedevrum/11425623/video_preview_0bcd89b1f80311ee8afce2eddbe20c63_1/orig);
+    background-size: cover;
+    height: 200px;
+    text-align: center;
+    font-size: 50px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
